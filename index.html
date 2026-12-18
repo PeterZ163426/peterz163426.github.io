@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="en" translate="no">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Haoyu Zhang (张好宇) · Academic Homepage</title>
+  <meta name="description" content="Haoyu Zhang (张好宇) — research on coding agents, reinforcement learning, multimodal models and radar sensing. Papers, experience and education.">
+  <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHJlY3Qgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByeD0iMTIiIGZpbGw9IiMxOTYyZDUiLz48cGF0aCBkPSJNMTAgMTN2MjJtMTMtMjJ2MjJNMTAgMjRoMTNtNC0xMWgxMkwyNyAzNWgxMiIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIzLjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGZpbGw9Im5vbmUiLz48L3N2Zz4K">
+  <style>*{box-sizing:border-box}
+:root{
+  --ink:#1d1d1f;--text:#424245;--muted:#68686e;--accent:#1165be;--tint:#eaf2ff;
+  --bg:#fff;--line:#e1e7f0;--soft:#f4f7fb;--wash:#f4f9ff;--header:68px;
+  color-scheme:light;scroll-behavior:smooth;scroll-padding-top:calc(var(--header) + 24px)
+}
+:root.dark{
+  --ink:#f0f5ff;--text:#cad6ea;--muted:#a4b4ce;--accent:#87baff;--tint:#203960;
+  --bg:#101828;--line:#2b3950;--soft:#19263c;--wash:#132541;color-scheme:dark
+}
+html[lang=en] [lang=zh-CN],html[lang=zh-CN] [lang=en],[hidden],.sprite,#menu,
+#theme .icon:last-child,.dark #theme .icon:first-child{display:none}
+.dark #theme .icon:last-child{display:block}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,figure,ul,ol{margin:0;padding:0}
+h1,h2,h3,strong{color:var(--ink)}
+strong{font-weight:600}
+a,button{color:var(--accent);text-decoration:none;transition:color .18s,background-color .18s,border-color .18s}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+button{cursor:pointer;border:0;background:none;font:inherit;padding:0}
+button,a:has(.icon){align-items:center;gap:7px;display:inline-flex;justify-content:center}
+button:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.icon{width:1.2em;height:1.2em;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;fill:none;flex:none}
+.wrap{width:min(90%,1290px);margin:auto}
+header{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
+.top,nav,.settings,.contacts,.section-head,.filters,.dialog-head,.actions,footer{display:flex;align-items:center}
+.top{height:var(--header);justify-content:space-between}
+.signature img{display:block;width:145px;height:auto}
+.dark .signature img{filter:brightness(0) invert(1)}
+nav{position:fixed;top:calc(50% + 30px);right:max(1.8vw, (100vw - 1430px)/2);transform:translateY(-50%);flex-direction:column;align-items:stretch;width:200px;gap:1px;padding:6px;border-radius:28px;background:color-mix(in srgb,var(--bg) 64%,transparent);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);border:1px solid var(--line);box-shadow:0 9px 26px #0d284214,0 2px 5px #0d284209}
+nav a,.settings button{color:var(--text);font-size:14px;font-weight:500}
+nav a{display:flex;align-items:center;gap:9px;padding:10px 13px;border-radius:22px}
+nav a:hover,nav a[aria-current]{text-decoration:none;background:var(--soft)}
+nav a[aria-current]{background:linear-gradient(115deg,var(--tint),#75aaf741);font-weight:600}
+@media(min-width:1101px) and (min-height:480px){
+  .intro,.content,footer.wrap{padding-right:185px}
+}
+.settings{gap:16px}
+.settings button{height:40px}
+#theme{width:32px;position:relative;margin-left:8px}
+#theme:before{content:"";position:absolute;left:-12px;height:18px;width:1px;background:var(--line)}
+#theme .icon,#menu .icon{width:20px;height:20px}
+#about{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse 49% 100% at 80% 88%,var(--tint),transparent);border-radius:0 0 32px 32px}
+#about:before{content:"";position:absolute;inset:0 0 0 auto;width:64%;background:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5NTAgNDgwIiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIj4KPGRlZnM+CiAgPGxpbmVhckdyYWRpZW50IGlkPSJpbmsiPjxzdG9wIHN0b3AtY29sb3I9IiM3NmFjZmYiIHN0b3Atb3BhY2l0eT0iMCIvPjxzdG9wIG9mZnNldD0iLjI3IiBzdG9wLWNvbG9yPSIjOTdjNWZmIiBzdG9wLW9wYWNpdHk9Ii4yNiIvPjxzdG9wIG9mZnNldD0iLjYiIHN0b3AtY29sb3I9IiM0NTc3ZTMiIHN0b3Atb3BhY2l0eT0iLjUiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM2Mjk3ZmMiIHN0b3Atb3BhY2l0eT0iLjIyIi8+PC9saW5lYXJHcmFkaWVudD4KICA8cmFkaWFsR3JhZGllbnQgaWQ9Indhc2giPjxzdG9wIHN0b3AtY29sb3I9IiM5MGM1ZmYiIHN0b3Atb3BhY2l0eT0iLjMyIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYzdlM2ZmIiBzdG9wLW9wYWNpdHk9IjAiLz48L3JhZGlhbEdyYWRpZW50Pgo8L2RlZnM+CjxlbGxpcHNlIGN4PSI1ODgiIGN5PSIyMzYiIHJ4PSI0NTUiIHJ5PSIyNDUiIGZpbGw9InVybCgjd2FzaCkiLz4KPGcgc3Ryb2tlPSJ1cmwoI2luaykiIHN0cm9rZS13aWR0aD0iLjkiIGZpbGw9Im5vbmUiPgo8cGF0aCBkPSJNMCAzMDZDMjM4IDM0MiAyOTAgOTAgNDg1IDIwMlM3MDYgNDIxIDk1OCAxMTciLz4KPHBhdGggZD0iTTAgMzEwQzIzOCAzNDAgMjkwIDk5IDQ4NSAyMDVTNzA2IDQxMSA5NTggMTE0Ii8+CjxwYXRoIGQ9Ik0wIDMxNEMyMzggMzM4IDI5MCAxMDggNDg1IDIwOFM3MDYgNDAxIDk1OCAxMTEiLz4KPHBhdGggZD0iTTAgMzE4QzIzOCAzMzYgMjkwIDExNyA0ODUgMjExUzcwNiAzOTEgOTU4IDEwOCIvPgo8cGF0aCBkPSJNMCAzMjJDMjM4IDMzNCAyOTAgMTI2IDQ4NSAyMTRTNzA2IDM4MSA5NTggMTA1Ii8+CjxwYXRoIGQ9Ik0wIDMyNkMyMzggMzMyIDI5MCAxMzUgNDg1IDIxN1M3MDYgMzcxIDk1OCAxMDIiLz4KPHBhdGggZD0iTTAgMzMwQzIzOCAzMzAgMjkwIDE0NCA0ODUgMjIwUzcwNiAzNjEgOTU4IDk5Ii8+CjxwYXRoIGQ9Ik0wIDMzNEMyMzggMzI4IDI5MCAxNTMgNDg1IDIyM1M3MDYgMzUxIDk1OCA5NiIvPgo8cGF0aCBkPSJNMCAzMzhDMjM4IDMyNiAyOTAgMTYyIDQ4NSAyMjZTNzA2IDM0MSA5NTggOTMiLz4KPHBhdGggZD0iTTAgMzQyQzIzOCAzMjQgMjkwIDE3MSA0ODUgMjI5UzcwNiAzMzEgOTU4IDkwIi8+CjxwYXRoIGQ9Ik0wIDM0NkMyMzggMzIyIDI5MCAxODAgNDg1IDIzMlM3MDYgMzIxIDk1OCA4NyIvPgo8cGF0aCBkPSJNMCAzNTBDMjM4IDMyMCAyOTAgMTg5IDQ4NSAyMzVTNzA2IDMxMSA5NTggODQiLz4KPHBhdGggZD0iTTAgMzU0QzIzOCAzMTggMjkwIDE5OCA0ODUgMjM4UzcwNiAzMDEgOTU4IDgxIi8+CjxwYXRoIGQ9Ik0wIDM1OEMyMzggMzE2IDI5MCAyMDcgNDg1IDI0MVM3MDYgMjkxIDk1OCA3OCIvPgo8cGF0aCBkPSJNMCAzNjJDMjM4IDMxNCAyOTAgMjE2IDQ4NSAyNDRTNzA2IDI4MSA5NTggNzUiLz4KPHBhdGggZD0iTTAgMzY2QzIzOCAzMTIgMjkwIDIyNSA0ODUgMjQ3UzcwNiAyNzEgOTU4IDcyIi8+CjxwYXRoIGQ9Ik0wIDM3MEMyMzggMzEwIDI5MCAyMzQgNDg1IDI1MFM3MDYgMjYxIDk1OCA2OSIvPgo8cGF0aCBkPSJNMCAzNzRDMjM4IDMwOCAyOTAgMjQzIDQ4NSAyNTNTNzA2IDI1MSA5NTggNjYiLz4KPHBhdGggZD0iTTAgMzc4QzIzOCAzMDYgMjkwIDI1MiA0ODUgMjU2UzcwNiAyNDEgOTU4IDYzIi8+CjxwYXRoIGQ9Ik0wIDM4MkMyMzggMzA0IDI5MCAyNjEgNDg1IDI1OVM3MDYgMjMxIDk1OCA2MCIvPgo8cGF0aCBkPSJNMCAzODZDMjM4IDMwMiAyOTAgMjcwIDQ4NSAyNjJTNzA2IDIyMSA5NTggNTciLz4KPHBhdGggZD0iTTAgMzkwQzIzOCAzMDAgMjkwIDI3OSA0ODUgMjY1UzcwNiAyMTEgOTU4IDU0Ii8+CjxwYXRoIGQ9Ik0wIDM5NEMyMzggMjk4IDI5MCAyODggNDg1IDI2OFM3MDYgMjAxIDk1OCA1MSIvPgo8cGF0aCBkPSJNMCAzOThDMjM4IDI5NiAyOTAgMjk3IDQ4NSAyNzFTNzA2IDE5MSA5NTggNDgiLz4KPHBhdGggZD0iTTAgNDAyQzIzOCAyOTQgMjkwIDMwNiA0ODUgMjc0UzcwNiAxODEgOTU4IDQ1Ii8+CjxwYXRoIGQ9Ik0wIDQwNkMyMzggMjkyIDI5MCAzMTUgNDg1IDI3N1M3MDYgMTcxIDk1OCA0MiIvPgo8cGF0aCBkPSJNMCA0MTBDMjM4IDI5MCAyOTAgMzI0IDQ4NSAyODBTNzA2IDE2MSA5NTggMzkiLz4KPHBhdGggZD0iTTAgNDE0QzIzOCAyODggMjkwIDMzMyA0ODUgMjgzUzcwNiAxNTEgOTU4IDM2Ii8+CjxwYXRoIGQ9Ik0wIDQxOEMyMzggMjg2IDI5MCAzNDIgNDg1IDI4NlM3MDYgMTQxIDk1OCAzMyIvPgo8cGF0aCBkPSJNMCA0MjJDMjM4IDI4NCAyOTAgMzUxIDQ4NSAyODlTNzA2IDEzMSA5NTggMzAiLz4KPHBhdGggZD0iTTAgNDI2QzIzOCAyODIgMjkwIDM2MCA0ODUgMjkyUzcwNiAxMjEgOTU4IDI3Ii8+CjxwYXRoIGQ9Ik0wIDQzMEMyMzggMjgwIDI5MCAzNjkgNDg1IDI5NVM3MDYgMTExIDk1OCAyNCIvPgo8cGF0aCBvcGFjaXR5PSIuNDYiIGQ9Ik0xMTAgMzQ4QzI3NSAzOTggNDg0IDMyMCA1ODUgMjA2Uzc1OCA0MCA5NjAgMTUxIi8+CjxwYXRoIG9wYWNpdHk9Ii40NiIgZD0iTTExMCAzNDNDMjc1IDM5NiA0ODQgMzE0IDU4NSAyMDlTNzU4IDQ5IDk2MCAxNTUiLz4KPHBhdGggb3BhY2l0eT0iLjQ2IiBkPSJNMTEwIDMzOEMyNzUgMzk0IDQ4NCAzMDggNTg1IDIxMlM3NTggNTggOTYwIDE1OSIvPgo8cGF0aCBvcGFjaXR5PSIuNDYiIGQ9Ik0xMTAgMzMzQzI3NSAzOTIgNDg0IDMwMiA1ODUgMjE1Uzc1OCA2NyA5NjAgMTYzIi8+CjxwYXRoIG9wYWNpdHk9Ii40NiIgZD0iTTExMCAzMjhDMjc1IDM5MCA0ODQgMjk2IDU4NSAyMThTNzU4IDc2IDk2MCAxNjciLz4KPHBhdGggb3BhY2l0eT0iLjQ2IiBkPSJNMTEwIDMyM0MyNzUgMzg4IDQ4NCAyOTAgNTg1IDIyMVM3NTggODUgOTYwIDE3MSIvPgo8cGF0aCBvcGFjaXR5PSIuNDYiIGQ9Ik0xMTAgMzE4QzI3NSAzODYgNDg0IDI4NCA1ODUgMjI0Uzc1OCA5NCA5NjAgMTc1Ii8+CjxwYXRoIG9wYWNpdHk9Ii40NiIgZD0iTTExMCAzMTNDMjc1IDM4NCA0ODQgMjc4IDU4NSAyMjdTNzU4IDEwMyA5NjAgMTc5Ii8+CjxwYXRoIG9wYWNpdHk9Ii40NiIgZD0iTTExMCAzMDhDMjc1IDM4MiA0ODQgMjcyIDU4NSAyMzBTNzU4IDExMiA5NjAgMTgzIi8+CjxwYXRoIG9wYWNpdHk9Ii40NiIgZD0iTTExMCAzMDNDMjc1IDM4MCA0ODQgMjY2IDU4NSAyMzNTNzU4IDEyMSA5NjAgMTg3Ii8+CjxwYXRoIG9wYWNpdHk9Ii40NiIgZD0iTTExMCAyOThDMjc1IDM3OCA0ODQgMjYwIDU4NSAyMzZTNzU4IDEzMCA5NjAgMTkxIi8+CjxwYXRoIG9wYWNpdHk9Ii40NiIgZD0iTTExMCAyOTNDMjc1IDM3NiA0ODQgMjU0IDU4NSAyMzlTNzU4IDEzOSA5NjAgMTk1Ii8+CjxwYXRoIG9wYWNpdHk9Ii40NiIgZD0iTTExMCAyODhDMjc1IDM3NCA0ODQgMjQ4IDU4NSAyNDJTNzU4IDE0OCA5NjAgMTk5Ii8+CjxwYXRoIG9wYWNpdHk9Ii40NiIgZD0iTTExMCAyODNDMjc1IDM3MiA0ODQgMjQyIDU4NSAyNDVTNzU4IDE1NyA5NjAgMjAzIi8+CjxwYXRoIG9wYWNpdHk9Ii40NiIgZD0iTTExMCAyNzhDMjc1IDM3MCA0ODQgMjM2IDU4NSAyNDhTNzU4IDE2NiA5NjAgMjA3Ii8+CjxwYXRoIG9wYWNpdHk9Ii40NiIgZD0iTTExMCAyNzNDMjc1IDM2OCA0ODQgMjMwIDU4NSAyNTFTNzU4IDE3NSA5NjAgMjExIi8+CjxwYXRoIG9wYWNpdHk9Ii40NiIgZD0iTTExMCAyNjhDMjc1IDM2NiA0ODQgMjI0IDU4NSAyNTRTNzU4IDE4NCA5NjAgMjE1Ii8+CjwvZz48ZyBmaWxsPSIjNjE5OWY0IiBvcGFjaXR5PSIuNiI+PGNpcmNsZSBjeD0iMzg0IiBjeT0iMTIxIiByPSIzIi8+PGNpcmNsZSBjeD0iMzU3IiBjeT0iMjg5IiByPSI0Ii8+PGNpcmNsZSBjeD0iNzYzIiBjeT0iMTA5IiByPSI0LjUiLz48Y2lyY2xlIGN4PSI4MjMiIGN5PSIyNjciIHI9IjMiLz48Y2lyY2xlIGN4PSI3MDAiIGN5PSIzNDIiIHI9IjIuOCIvPjxjaXJjbGUgY3g9IjQ4MCIgY3k9IjYzIiByPSIyIi8+PGNpcmNsZSBjeD0iMjUyIiBjeT0iMjQwIiByPSIyLjUiLz48L2c+Cjwvc3ZnPgo=) center/100% 100% no-repeat;opacity:.32;z-index:-1}
+.intro{display:grid;grid-template-columns:62% 33%;gap:5%;align-items:center;padding-block:clamp(56px,8vh,94px);min-height:min(790px,calc(100svh - var(--header)))}
+.bio{max-width:645px}
+h1{font-size:clamp(46px,4.9vw,70px);font-weight:700;letter-spacing:-.05em;line-height:1.15;margin:0 0 28px}
+h1 small{font-size:.42em;font-weight:500;letter-spacing:.05em;white-space:nowrap;margin-left:6px;color:var(--muted)}
+.bio p{font-size:18px;line-height:1.66;letter-spacing:-.014em;margin-top:18px;text-wrap:pretty}
+.bio p[lang=zh-CN]{line-height:1.95;letter-spacing:.02em}
+.contacts{gap:12px;margin-top:28px}
+.contacts a,.primary{border:1px solid transparent;border-radius:30px;color:var(--ink);background:var(--soft);padding:0 19px;height:42px;font-size:15px;font-weight:550;gap:9px;box-shadow:0 2px 6px #17396c06}
+.contacts a:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
+.contacts a.primary,.primary{background:#0672db;color:white;border-color:transparent}
+.contacts a.primary:hover,.primary:hover{background:#084eb6;color:white}
+.contacts .icon{width:19px;height:19px}
+.contacts a:nth-child(2) .icon{width:22px;height:22px}
+figure{display:grid;justify-items:center;gap:18px;padding-top:17px}
+figure img{display:block;width:min(90%,254px);height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 3%;border:6px solid white;border-radius:50%;box-shadow:0 12px 38px #16478524,0 1px 7px #13417210}
+figcaption{font-size:15px;line-height:1.55;color:var(--muted);text-align:center;max-width:245px}
+.content section{margin-top:43px}
+.section-head,.dialog-head{justify-content:space-between}
+.section-head{gap:12px;padding-bottom:14px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+h2{font-size:28px;letter-spacing:-.035em;line-height:1.3;display:flex;align-items:center;gap:12px;font-weight:650}
+h2 .icon{color:var(--accent);width:26px;height:26px}
+.more,.filters button,.actions,.actions button,.dialog-head button{font-size:14px;font-weight:500}
+.more{padding:6px 0 6px 8px}
+.more:hover,.actions button:hover{text-decoration:underline}
+.more[aria-expanded=true] svg{transform:rotate(180deg)}
+#updates{list-style:none;margin-top:14px}
+#updates li{display:grid;grid-template-columns:92px 1fr;font-size:16px;position:relative;padding:7px 0;line-height:1.65}
+#updates time{font-size:14px;letter-spacing:.02em;font-variant-numeric:tabular-nums;color:var(--muted);font-weight:550;line-height:26px}
+
+#updates:not(.expanded) li:nth-child(n+5){display:none}
+#updates a{font-weight:550}
+.filters{gap:2px}
+.filters button{padding:5px 13px;border-radius:18px;color:var(--muted)}
+.filters button:hover,.filters [aria-pressed=true]{background:var(--tint);color:var(--accent)}
+.paper{display:grid;grid-template-columns:122px 1fr;gap:20px;align-items:baseline;padding:24px 0}
+.paper[hidden]{display:none}
+.paper:not([hidden])~.paper,.entry+.entry{border-top:1px solid var(--line)}
+.venue{color:var(--accent);font-size:15px;font-weight:600}
+h3{font-weight:620;letter-spacing:-.022em;line-height:1.4;font-size:19px}
+h3 a{color:inherit}
+h3 a:hover{color:var(--accent)}
+.byline,.role{margin-top:5px;color:var(--muted);font-size:15px}
+.actions{gap:18px;margin-top:7px}
+.entry{display:grid;grid-template-columns:1fr auto;padding:22px 0;gap:10px 18px}
+.entry>p{grid-column:1/-1}
+.date{font-size:15px;color:var(--muted);font-variant-numeric:tabular-nums}
+.awards{padding:14px 0 0 20px}
+.awards li{padding:5px 0 5px 4px}
+.awards li::marker{color:var(--accent)}
+footer.wrap{margin-top:56px;padding:26px 0 32px;border-top:1px solid var(--line);font-size:14px;gap:16px;color:var(--muted);flex-wrap:wrap}
+footer a:last-child{margin-left:auto}
+@media(max-width:1100px),(max-height:479px){
+  nav{top:auto;right:0;transform:none;width:100%;border-radius:0}
+  .intro{min-height:0;padding-block:55px}
+  .bio p{font-size:17px}
+  :root{--header:62px}
+  #menu{display:inline-flex;width:32px}
+  #menu[aria-expanded=false] .icon:last-child,#menu[aria-expanded=true] .icon:first-child,nav{display:none}
+  nav.open{max-height:calc(100svh - 62px);overflow:auto;position:absolute;top:100%;left:0;right:0;display:grid;gap:0;padding:8px 5% 18px;height:auto;background:var(--bg);box-shadow:0 15px 22px #0b2a4f12}
+  nav a{padding:10px 0;font-size:16px}nav a[aria-current]:after{display:none}
+  .settings{gap:12px}
+  .intro{grid-template-columns:64% 31%}
+  figure img{width:min(100%,240px)}
+  .contacts{gap:8px}.contacts a{padding:0 14px;font-size:14px}
+  #about:before{width:68%}
+}
+@media(max-width:700px){
+  .wrap{width:89%}
+  #about:before{width:130%;right:-30%;height:210px;opacity:.75}
+  #about{background:linear-gradient(180deg,var(--wash),var(--bg) 73%)}
+  .intro{display:block;padding:35px 0 34px;position:relative}
+  figure{position:absolute;top:28px;right:0;padding:0;gap:0}
+  figure img{width:clamp(86px,23vw,116px);border:3px solid white}
+  figcaption{display:none}
+  h1{font-size:clamp(27px,7.5vw,40px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:7px;min-height:clamp(80px,21vw,108px);margin-bottom:24px}
+  h1 small{font-size:20px;margin:0}
+  .bio p{font-size:16px;line-height:1.68;margin-top:12px}
+  .contacts{margin-top:22px;gap:8px;flex-wrap:wrap}
+  .contacts a{height:38px;font-size:13px;gap:6px;padding:0 12px}
+  .contacts a .icon,.contacts a:nth-child(2) .icon{width:16px;height:16px}
+  .content section{margin-top:32px}h2{font-size:23px;gap:9px}h2 .icon{width:22px;height:22px}
+  .section-head{padding-bottom:10px}
+  #updates li{grid-template-columns:79px 1fr;font-size:16px;padding:8px 0}
+  #updates time{font-size:13px}
+  .filters button{font-size:13px;padding:5px 7px}
+  .paper,.entry{display:block;padding:21px 0}
+  .venue{margin-bottom:5px}
+  .paper h3,.entry h3{font-size:17px;letter-spacing:-.015em}
+  .date,.role,.byline{font-size:14px}
+  .entry>p{margin-top:8px}.date{margin-top:3px}
+  .actions{gap:10px 13px;clear:both}
+  .entry,.awards{font-size:16px}
+  footer.wrap{gap:5px 12px;font-size:13px;margin-top:34px}
+  footer a:nth-child(2){order:3;width:100%}
+}
+@media(max-width:390px){
+  .contacts{gap:5px}.contacts a{padding:0 8px;font-size:12px;gap:4px}
+  .signature img{width:108px}.settings{gap:8px}
+}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
+@media print{header,.more,.filters,dialog{display:none!important}.paper,.entry,section{break-inside:avoid}.paper[hidden]{display:grid}.content section{margin-top:22px}}
+</style>
+</head>
+<body>
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M2.5 12h19"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.8 14.2A9 9 0 0 1 9.8 3.1a9.1 9.1 0 1 0 11 11.1Z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M19 19l-1.5-1.5M19 5l-1.5 1.5M5 19l1.5-1.5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10q0 4-8 12Q4 14 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+  <symbol id="i-email" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="m1.5 9 10.5-5 10.5 5L12 14Z" fill="currentColor" stroke-width="1.2"/><path d="M5 12v5q7 5 14 0v-5L12 15.5Z" fill="currentColor" stroke="none"/><path d="M22 9v7"/></symbol>
+  <symbol id="i-git" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .8A11.4 11.4 0 0 0 8.4 23c.6.1.8-.2.8-.5v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.7.4-1.2.7-1.5-2.5-.3-5.2-1.3-5.2-5.7 0-1.2.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11.3 11.3 0 0 1 5.8 0c2.2-1.5 3.1-1.2 3.1-1.2.7 1.6.3 2.8.2 3.1.7.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1 .8 2.1v3.1c0 .3.2.6.8.5A11.4 11.4 0 0 0 12 .8Z"/></symbol>
+  <symbol id="i-news" viewBox="0 0 24 24"><path d="M5 21h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H9a2 2 0 0 0-2 2v14a2 2 0 0 1-4 0V8h4M11 8h6m-6 4h6m-6 4h4"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 4.5v15Q8 18 12 21q4-3 10-1.5v-15Q16 3 12 6v15"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-work" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M2 12q10 4 20 0m-10 1v3"/></symbol>
+  <symbol id="i-school" viewBox="0 0 24 24"><path d="M1 9 12 4 23 9 12 14ZM5 11v6q7 5 14 0v-6m3-1v7"/></symbol>
+  <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="7"/><path d="m7 14-2 8 7-3 7 3-2-8"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6q-2 0-2 2v16q0 2 2 2h12q2 0 2-2V8Zm0 0v6h6M8 12h8m-8 4h6"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7"/></symbol>
+  <symbol id="i-cite" viewBox="0 0 24 24"><path d="M10 5q-7 2-7 10v4h7v-7H6q0-3 4-4Zm11 0q-7 2-7 10v4h7v-7h-4q0-3 4-4Z"/></symbol>
+  <symbol id="i-person" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21a8 7 0 0 1 16 0Z"/></symbol>
+</svg>
+<header>
+  <div class="wrap top">
+    <a href="#about" class="signature"><img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjQ1IDc0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzExMWIyYyIgc3Ryb2tlLXdpZHRoPSIzLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI+CjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAsNikgcm90YXRlKC01IDEyMCAzMykiPgo8cGF0aCBkPSJNNCAyMlExNiA2IDI3IDRDMzQgMyAxMyAzMyA5IDQ4UTEyIDQzIDE4IDM4TTcgMzNRMjkgMjUgNTQgMjRNNTQgMTRRNjIgMSA1NiA0QzQ5IDggMzIgNDcgMzggNDVMNTEgMzQiLz4KPHBhdGggZD0iTTYyIDMyQzYzIDIyIDQ4IDM1IDQ5IDQyUTUwIDQ3IDYzIDI5UTUzIDQ3IDYyIDQxTDcxIDMzQzc5IDIxIDYzIDQ0IDczIDQyQzc5IDQzIDg2IDMwIDgxIDI4Qzc2IDI2IDc2IDM2IDgyIDM2UTg4IDM3IDkyIDMwQzg2IDQyIDg3IDQ4IDEwMiAzMFE5MCA1OCA3OCA2MkM2NiA2NCA4MiA0OCAxMTIgMzZRMTE2IDI2IDEwOSAzMEMxMDMgMzMgMTAyIDQ2IDExMSA0MVExMTggMzUgMTEyIDMwUTExMiA0MCAxMzIgMjgiLz4KPHBhdGggZD0iTTEyOCAxNEMxMzggNCAxNTggNCAxNjggNVExMjkgMzkgMTI1IDQ3UTE0MyAzOSAxNzQgNDNNMTM1IDI5TDE2MCAyNCIvPgo8cGF0aCBkPSJNMTU4IDQyQzE2OSAyNSAxOTEgMyAxODQgNFExNzYgNSAxNTkgNDJRMTgyIDE5IDE3NCAzNVExNjYgNDkgMTg1IDMzTTE5NiAzMkMxOTcgMjEgMTc5IDM3IDE4MyA0MlExODUgNDUgMTk3IDI4UTE4OCA1MCAyMDYgMzBMMjAxIDQxUTIyMSAxNyAyMTMgMzVRMjA4IDQ2IDIyMSAzNFEyMzIgMjMgMjMxIDMyQzIyOCAyNyAyMTUgNDUgMjI0IDQxTDIzMyAzMEMyMjggNDUgMjEzIDY2IDIwNSA2MlExOTUgNTcgMjQzIDM3Ii8+CjwvZz48L3N2Zz4K" width="142" height="43" alt="Haoyu Zhang"></a>
+    <nav id="nav"><a href="#about" aria-current="location"><svg class="icon" aria-hidden="true"><use href="#i-person"/></svg><span lang="en">About Me</span><span lang="zh-CN">关于我</span></a>
+    <a href="#news"><svg class="icon" aria-hidden="true"><use href="#i-news"/></svg><span lang="en">News</span><span lang="zh-CN">动态</span></a>
+    <a href="#publications"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><span lang="en">Publications</span><span lang="zh-CN">论文</span></a>
+    <a href="#experience"><svg class="icon" aria-hidden="true"><use href="#i-work"/></svg><span lang="en">Experience</span><span lang="zh-CN">实习</span></a>
+    <a href="#education"><svg class="icon" aria-hidden="true"><use href="#i-school"/></svg><span lang="en">Education</span><span lang="zh-CN">教育</span></a>
+    <a href="#honors"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg><span lang="en">Honors and Awards</span><span lang="zh-CN">荣誉</span></a></nav>
+    <div class="settings">
+      <button id="language"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg><span>中文</span></button>
+      <button id="theme" aria-label="Dark mode" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-moon"/></svg><svg class="icon" aria-hidden="true"><use href="#i-sun"/></svg></button>
+      <button id="menu" aria-label="Navigation" aria-controls="nav" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+  </div>
+</header>
+<main>
+  <section id="about">
+    <div class="wrap intro">
+      <div class="bio">
+        <h1>Haoyu Zhang <small>张好宇</small></h1>
+        <p lang="en">Hi! I’m Haoyu Zhang (张好宇). I studied at the <a href="https://en.ustc.edu.cn/">University of Science and Technology of China (USTC)</a> for my master’s degree and received my B.Eng. from the <a href="https://en.uestc.edu.cn/">University of Electronic Science and Technology of China (UESTC)</a> in 2023.</p>
+        <p lang="zh-CN">你好，我是张好宇。我在<a href="https://www.ustc.edu.cn/">中国科学技术大学</a>网络空间安全学院攻读硕士，2023 年本科毕业于<a href="https://www.uestc.edu.cn/">电子科技大学</a>信息与通信工程学院。</p>
+        <p lang="en">My research interests include <strong>coding agents</strong>, <strong>reinforcement learning</strong>, and <strong>multimodal language models</strong>. At <a href="#experience">Alibaba’s Tongyi Lab</a>, I work on how agents use tools and verify their code. I previously studied radar sensing and biomedical signals.</p>
+        <p lang="zh-CN">我的研究方向包括<strong>编程智能体</strong>、<strong>强化学习</strong>和<strong>多模态大语言模型</strong>。在<a href="#experience">阿里巴巴通义实验室</a>，我主要研究如何让编程智能体使用工具、验证代码。此前，我也做过毫米波雷达感知和生物医学信号处理方面的研究。</p>
+        <p><span lang="en">Feel free to contact me at </span><span lang="zh-CN">欢迎发邮件至 </span><a href="mailto:hyuzhang2001@163.com">hyuzhang2001@163.com</a><span lang="en">.</span><span lang="zh-CN">。</span></p>
+        <div class="contacts">
+          <a class="primary" href="mailto:hyuzhang2001@163.com" title="hyuzhang2001@163.com"><svg class="icon" aria-hidden="true"><use href="#i-email"/></svg><span lang="en">Email</span><span lang="zh-CN">邮箱</span></a>
+          <a href="https://scholar.google.com/citations?hl=en&amp;user=D1J2rTgAAAAJ"><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg><span lang="en">Google Scholar</span><span lang="zh-CN">谷歌学术</span></a>
+          <a href="https://github.com/PeterZ163426"><svg class="icon" aria-hidden="true"><use href="#i-git"/></svg>GitHub</a>
+        </div>
+      </div>
+      <figure>
+        <img src="data:image/jpeg;base64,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" width="198" height="198" alt="Haoyu Zhang 张好宇">
+        <figcaption><span lang="en">University of Science and Technology of China<br>Hefei, China</span><span lang="zh-CN">中国科学技术大学<br>中国 · 合肥</span></figcaption>
+      </figure>
+    </div>
+  </section>
+<div class="wrap content">
+<section id="news">
+  <div class="section-head"><h2><span lang="en">News</span><span lang="zh-CN">最新动态</span></h2><button class="more" aria-expanded="false" aria-controls="updates"><span lang="en">Show all</span><span lang="zh-CN">展开全部</span><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></button></div>
+  <ol id="updates">
+    <li><time datetime="2026-12">2026.12</time><div><span lang="en">Our paper <a href="https://openreview.net/forum?id=6CzaifPXVg">SWE-AaaV</a> was accepted at <strong>ICLR 2027</strong>!</span><span lang="zh-CN">我们的论文 <a href="https://openreview.net/forum?id=6CzaifPXVg">SWE-AaaV</a> 被 <strong>ICLR 2027</strong> 录用！</span></div></li>
+    <li><time datetime="2026-12">2026.12</time><div><span lang="en">We introduced <a href="https://arxiv.org/abs/2612.11463">CausalViT</a>, a causal vision encoder that scales to millions of visual tokens.</span><span lang="zh-CN">我们发布了预印本 <a href="https://arxiv.org/abs/2612.11463">CausalViT</a>，探索在固定的历史内存开销下处理数百万个视觉 token。</span></div></li>
+    <li><time datetime="2026-11">2026.11</time><div><span lang="en">We introduced <a href="https://vibeprevisbench.github.io/">VibePrevisBench</a> to evaluate how coding agents build 4D scenes in Blender.</span><span lang="zh-CN">我们发布了 <a href="https://vibeprevisbench.github.io/">VibePrevisBench</a>，评估编程智能体在 Blender 中生成四维场景的能力。</span></div></li>
+    <li><time datetime="2026-10">2026.10</time><div><span lang="en">We released <a href="https://vibevideobench.github.io/">VibeVideoBench</a>, a benchmark for video generation through code.</span><span lang="zh-CN">我们发布了 <a href="https://vibevideobench.github.io/">VibeVideoBench</a>，用 239 项任务评估多模态智能体编写代码制作视频的能力。</span></div></li>
+    <li><time datetime="2025-08">2025.08</time><div><span lang="en">My first-author paper <a href="https://doi.org/10.1109/TMC.2025.3546757">UMIMO</a> appeared in IEEE Transactions on Mobile Computing.</span><span lang="zh-CN">我的一作论文 <a href="https://doi.org/10.1109/TMC.2025.3546757">UMIMO</a> 刊登于 IEEE Transactions on Mobile Computing。</span></div></li>
+    <li><time datetime="2025-05">2025.05</time><div><span lang="en">I joined Alibaba’s Tongyi Lab as an intern to work on post-training for coding agents.</span><span lang="zh-CN">加入阿里巴巴通义实验室，参与编程智能体后训练。</span></div></li>
+    <li><time datetime="2023-09">2023.09</time><div><span lang="en">I started my master’s studies at the University of Science and Technology of China.</span><span lang="zh-CN">进入中国科学技术大学网络空间安全学院攻读硕士。</span></div></li>
+    <li><time datetime="2023-04">2023.04</time><div><span lang="en">My first-author paper <a href="https://doi.org/10.1016/j.bspc.2023.104582">Domain Contrast Network</a> appeared in Biomedical Signal Processing and Control.</span><span lang="zh-CN">我的一作论文 <a href="https://doi.org/10.1016/j.bspc.2023.104582">Domain Contrast Network</a> 刊登于 Biomedical Signal Processing and Control。</span></div></li>
+  </ol>
+</section>
+<section id="publications">
+  <div class="section-head"><h2><span lang="en">Publications</span><span lang="zh-CN">学术论文</span></h2><div class="filters"><button data-filter="all" aria-pressed="true"><span lang="en">All</span><span lang="zh-CN">全部</span></button><button data-filter="conference" aria-pressed="false"><span lang="en">Conferences</span><span lang="zh-CN">会议</span></button><button data-filter="journal" aria-pressed="false"><span lang="en">Journals</span><span lang="zh-CN">期刊</span></button><button data-filter="preprint" aria-pressed="false"><span lang="en">Preprints</span><span lang="zh-CN">预印本</span></button></div></div>
+  <div id="papers"></div>
+  <noscript><a href="https://scholar.google.com/citations?hl=en&amp;user=D1J2rTgAAAAJ">See all publications on Google Scholar</a></noscript>
+</section>
+<section id="experience">
+  <div class="section-head"><h2><span lang="en">Experience</span><span lang="zh-CN">实习经历</span></h2></div>
+  <article class="entry"><div><h3><span lang="en">Alibaba · Tongyi Lab</span><span lang="zh-CN">阿里巴巴 · 通义实验室</span></h3><p class="role"><span lang="en">Algorithm Intern, Qwen-Coder & Qoder</span><span lang="zh-CN">大模型算法实习生 · Qwen-Coder 与 Qoder</span></p></div><div class="date"><span lang="en">May 2025 – Present</span><span lang="zh-CN">2025.05 至今</span></div><p><span lang="en">I built environments for training coding agents with verifiable rewards. I also worked on tool use, reasoning quality, and compressing long tool outputs so agents can keep track of a task across many steps.</span><span lang="zh-CN">我搭建了带有可验证奖励的编程智能体训练环境，研究工具调用、推理质量和长任务中的上下文管理，包括如何压缩冗长的工具返回结果。</span></p></article>
+  <article class="entry"><div><h3><span lang="en">ByteDance · Douyin</span><span lang="zh-CN">字节跳动 · 抖音</span></h3><p class="role"><span lang="en">Multimodal Algorithm Intern, Platform Governance</span><span lang="zh-CN">多模态大模型算法实习生 · 平台治理</span></p></div><div class="date"><span lang="en">Jan – Apr 2025</span><span lang="zh-CN">2025.01 – 2025.04</span></div><p><span lang="en">I combined two vision encoders to help a multimodal model spot small differences between near-duplicate videos.</span><span lang="zh-CN">我将两种视觉编码器结合起来，帮助多模态模型识别相似视频之间的细微差异，用于抖音视频消重。</span></p></article>
+</section>
+<section id="education">
+  <div class="section-head"><h2><span lang="en">Education</span><span lang="zh-CN">教育背景</span></h2></div>
+  <article class="entry"><div><h3><span lang="en">University of Science and Technology of China</span><span lang="zh-CN">中国科学技术大学</span></h3><p class="role"><span lang="en">Master’s program · School of Cyber Science and Technology</span><span lang="zh-CN">硕士研究生 · 网络空间安全学院</span></p></div><div class="date"><span lang="en">Sep 2023 – Jul 2026</span><span lang="zh-CN">2023.09 – 2026.07</span></div><p><span lang="en">I studied unsupervised radar sensing in UMIMO and explored how to transfer knowledge from ECG reports to contactless radar sensing in CCD-LLM.</span><span lang="zh-CN">我在 UMIMO 中研究毫米波雷达的无监督学习，在 CCD-LLM 中探索如何将心电图与诊断报告中学到的知识迁移到非接触式雷达感知。</span></p></article>
+  <article class="entry"><div><h3><span lang="en">University of Electronic Science and Technology of China</span><span lang="zh-CN">电子科技大学</span></h3><p class="role"><span lang="en">Bachelor of Engineering · School of Information and Communication Engineering</span><span lang="zh-CN">工学学士 · 信息与通信工程学院</span></p></div><div class="date"><span lang="en">Sep 2019 – Jul 2023</span><span lang="zh-CN">2019.09 – 2023.07</span></div><p><span lang="en">Honghu Honors Program · GPA 3.94/4.00 · Ranked 3rd of 221 students</span><span lang="zh-CN">鸿鹄计划实验班 · GPA 3.94/4.00 · 专业排名 3/221</span></p></article>
+</section>
+<section id="honors">
+  <div class="section-head"><h2><span lang="en">Honors & Awards</span><span lang="zh-CN">荣誉奖励</span></h2></div>
+  <ul class="awards">
+    <li><span lang="en"><strong>Outstanding Winner & AMS Award</strong>, Mathematical Contest in Modeling (MCM)</span><span lang="zh-CN">美国大学生数学建模竞赛<strong>特等奖及美国数学学会（AMS）冠名奖</strong></span></li>
+    <li><span lang="en"><strong>National Scholarship</strong> and two National Encouragement Scholarships</span><span lang="zh-CN"><strong>国家奖学金</strong>、国家励志奖学金（两次）</span></li>
+    <li><span lang="en">Scholarship Honoring Modern Scientists, UESTC (12 recipients university-wide)</span><span lang="zh-CN">电子科技大学感恩近代科学家奖学金（全校 12 人）</span></li>
+    <li><span lang="en">Outstanding Graduate of Sichuan Province and Outstanding Graduate of UESTC</span><span lang="zh-CN">四川省优秀毕业生、电子科技大学优秀毕业生</span></li>
+  </ul>
+</section>
+</div>
+</main>
+<footer class="wrap"><span>© 2026 Haoyu Zhang</span><a href="mailto:hyuzhang2001@163.com">hyuzhang2001@163.com</a><a href="#about"><span lang="en">Back to top</span><span lang="zh-CN">回到顶部</span><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a></footer>
+<script>const art={};
+// Keep publications in reverse chronological order. The author list also populates BibTeX.
+const papers = [
+  {
+    id: "swe",
+    title: "SWE-AaaV: Building Adaptive Executable Evidence for Coding Agent Rewards",
+    conference: "ICLR",
+    year: 2027,
+    url: "https://openreview.net/forum?id=6CzaifPXVg",
+    summary: "How can we tell whether a patch fixes a bug when the original tests miss an edge case? SWE-AaaV generates and runs paired tests for candidate and reference patches to give coding agents more reliable rewards.",
+    zh: "当原有测试遗漏边界情况时，如何判断补丁是否真正修复了问题？SWE-AaaV 为候选补丁和参考补丁生成配对测试并执行，为训练编程智能体提供更可靠的奖励信号。"
+  },
+  {
+    "id": "causalvit",
+    "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+    "authors": [
+      "Muxi Diao",
+      "Lele Yang",
+      "Jiankang Chen",
+      "Bin Wen",
+      "Jiapeng Chen",
+      "Xiaohui Chen",
+      "Yulong Chen",
+      "Yuzhe Chen",
+      "Anran Ding",
+      "Haonan Fan",
+      "Yiyang Fan",
+      "Hongyi Fu",
+      "Xujie Han",
+      "Yufei Han",
+      "Wentao Hong",
+      "Kaiyu Jiang",
+      "Shixin Jiang",
+      "Bingyi Li",
+      "Chunyang Li",
+      "Xiaowei Li",
+      "Yingxin Li",
+      "Zihan Lin",
+      "Changyi Liu",
+      "Mingqiao Liu",
+      "Xikai Liu",
+      "Xinwei Long",
+      "Yancheng Long",
+      "Zeyi Lu",
+      "Na Nie",
+      "Yijie Nie",
+      "Rui Peng",
+      "Qile Su",
+      "Jianxiong Wang",
+      "Xu Wang",
+      "Yunkun Wang",
+      "Zeyu Wang",
+      "Qingliu Wu",
+      "Yu Xia",
+      "Hanwei Xiao",
+      "Haoyang Xu",
+      "Wenbin Xu",
+      "Zhonghao Yan",
+      "Haoyu Zhang",
+      "Luoyuan Zhang",
+      "Qi Zhang",
+      "Tianke Zhang",
+      "Xuanyu Zheng",
+      "Lingzhi Zhou",
+      "Tingting Gao",
+      "Chengru Song"
+    ],
+    "year": 2026,
+    "arxiv": "2612.11463",
+    "project": "https://causalvit.github.io/",
+    "summary": "We designed a vision encoder that processes a video in sequence, keeping memory for past frames constant even as the video grows to millions of tokens.",
+    "zh": "我们设计了一种按时间顺序处理视频的视觉编码器。即使输入增加到数百万个视觉 token，保存历史信息所需的内存仍保持不变。"
+  },
+  {
+    "id": "previs",
+    "title": "VibePrevisBench: Evaluating Agentic Coding for 4D Scene Generation in Blender",
+    "authors": [
+      "Yuzhe Chen",
+      "Muxi Diao",
+      "Lele Yang",
+      "Wenbin Xu",
+      "Xuyang Liu",
+      "Qile Su",
+      "Changyi Liu",
+      "Jiankang Chen",
+      "Kaiyu Jiang",
+      "Haoyu Zhang",
+      "Hongyi Fu",
+      "Jianxiong Wang",
+      "Tianke Zhang",
+      "Haonan Fan",
+      "Yingxin Li",
+      "Bingyi Li",
+      "Xu Wang",
+      "Xuanyu Zheng",
+      "Bin Wen",
+      "Tingting Gao",
+      "Jiale Cao"
+    ],
+    "year": 2026,
+    "arxiv": "2611.15789",
+    "project": "https://vibeprevisbench.github.io/",
+    "summary": "We test whether coding agents can build animated Blender scenes from a brief. The benchmark checks both the scene itself and the rendered video.",
+    "zh": "我们设计了 242 项任务，测试编程智能体能否根据需求在 Blender 中搭建动态场景，并分别评估场景结构和渲染视频。"
+  },
+  {
+    "id": "video",
+    "title": "VibeVideoBench: Evaluating Multimodal Agents on Code-Driven Video Generation",
+    "authors": [
+      "Muxi Diao",
+      "Wenbin Xu",
+      "Lele Yang",
+      "Xuyang Ma",
+      "Yuzhe Chen",
+      "Jiankang Chen",
+      "Kaiyu Jiang",
+      "Changyi Liu",
+      "Haoyu Zhang",
+      "Hongyi Fu",
+      "Jianxiong Wang",
+      "Tianke Zhang",
+      "Haonan Fan",
+      "Yingxin Li",
+      "Bingyi Li",
+      "Xu Wang",
+      "Xuanyu Zheng",
+      "Bin Wen",
+      "Tingting Gao",
+      "Wentao Zhang",
+      "Weiran Xu",
+      "Kongming Liang",
+      "Zhanyu Ma"
+    ],
+    "year": 2026,
+    "arxiv": "2610.35864",
+    "project": "https://vibevideobench.github.io/",
+    "summary": "We test how well multimodal agents can write code and use editing tools to make complete videos across 239 tasks in English and Chinese.",
+    "zh": "我们通过 239 项中英文任务，评估多模态智能体能否编写代码、调用音视频工具并交付完整视频。"
+  },
+  {
+    "id": "umimo",
+    "title": "UMIMO: Universal Unsupervised Learning for mmWave Radar Sensing With MIMO Array Synthesis",
+    "authors": [
+      "Haoyu Zhang",
+      "Dongheng Zhang",
+      "Ruiyuan Song",
+      "Zhi Wu",
+      "Jinbo Chen",
+      "Liang Fang",
+      "Zhi Lu",
+      "Yang Hu",
+      "Hui Lin",
+      "Yan Chen"
+    ],
+    "year": 2025,
+    "journal": "IEEE Transactions on Mobile Computing",
+    "venue": "IEEE TMC",
+    "volume": 24,
+    "number": 8,
+    "pages": "7042--7058",
+    "doi": "10.1109/TMC.2025.3546757",
+    "summary": "We use different antenna combinations to create paired views of the same radar signal. The model learns from these pairs without manual labels.",
+    "zh": "我们利用不同的天线组合，从同一段雷达信号构造对比学习所需的正样本对，让模型在没有人工标注的情况下学习感知特征。"
+  },
+  {
+    "id": "dcn",
+    "title": "Domain Contrast Network for cross-muscle ALS disease identification with EMG signal",
+    "authors": [
+      "Haoyu Zhang",
+      "Yan Liu",
+      "Zhongfei Qing",
+      "Ji He",
+      "Shenghua Teng",
+      "Xujian Wang",
+      "Chenxu Hao",
+      "Shuo Zhang",
+      "Dongsheng Fan",
+      "Guiping Su"
+    ],
+    "year": 2023,
+    "journal": "Biomedical Signal Processing and Control",
+    "venue": "BSPC",
+    "volume": 82,
+    "pages": "104582",
+    "doi": "10.1016/j.bspc.2023.104582",
+    "summary": "We studied how to identify patterns of nerve damage shared by EMG recordings from different muscles, so that a model trained on one muscle can recognize ALS in another.",
+    "zh": "我们研究如何从不同肌肉的肌电信号中提取神经损伤的共同特征，让模型能够跨肌肉识别肌萎缩侧索硬化症（ALS）。"
+  }
+];
+
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const root = document.documentElement;
+const bilingual = (en, zh) => '<span lang="en">'+en+'</span><span lang="zh-CN">'+zh+'</span>';
+const icon = name => '<svg class="icon" aria-hidden="true"><use href="#i-'+name+'"/></svg>';
+function setting(key, value) {
+  try {
+    if (value === undefined) return localStorage.getItem('hz.'+key);
+    localStorage.setItem('hz.'+key, value);
+  } catch { /* Local files or private browsing can disable storage. */ }
+}
+
+function language(lang) {
+  root.lang = lang;
+  const zh = lang === 'zh-CN';
+  $('#language span').textContent = zh ? 'English' : '中文';
+  $('#menu').ariaLabel = zh ? '导航菜单' : 'Navigation';
+  $('#theme').ariaLabel = zh ? '深色模式' : 'Dark mode';
+  document.title = zh ? '张好宇 · 个人主页' : 'Haoyu Zhang (张好宇) · Academic Homepage';
+}
+language(setting('lang') === 'zh-CN' ? 'zh-CN' : 'en');
+$('#language').onclick = () => {
+  const active = currentSection();
+  const position = active.getBoundingClientRect().top;
+  language(root.lang === 'en' ? 'zh-CN' : 'en');
+  setting('lang', root.lang);
+  window.scrollBy({top:active.getBoundingClientRect().top-position, behavior:'instant'});
+};
+function theme(dark) {
+  root.classList.toggle('dark', dark);
+  $('#theme').setAttribute('aria-pressed', dark);
+}
+theme(setting('theme') === 'dark');
+$('#theme').onclick = () => {
+  theme(!root.classList.contains('dark'));
+  setting('theme',root.classList.contains('dark')?'dark':'light');
+};
+function menu(open) {
+  $('nav').classList.toggle('open',open);
+  $('#menu').setAttribute('aria-expanded',open);
+}
+$('#menu').onclick = () => menu(!$('nav').classList.contains('open'));
+document.addEventListener('click', e => {
+  if (!e.target.closest('#menu')) menu(false);
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && $('nav').classList.contains('open')) {
+    menu(false);
+    $('#menu').focus();
+  }
+});
+$('.more').onclick = () => {
+  const expanded = $('#updates').classList.toggle('expanded');
+  $('.more').setAttribute('aria-expanded',expanded);
+  $('.more').innerHTML = (expanded ? bilingual('Show less','收起') : bilingual('Show all','展开全部'))+icon('down');
+};
+
+function authors(p, full) {
+  if (!p.authors) return bilingual('Accepted at the International Conference on Learning Representations','国际学习表征会议已录用');
+  const names = p.authors.map(a => a === 'Haoyu Zhang' ? '<strong>'+a+'</strong>' : a);
+  if (full) return names.join(', ');
+  const me = p.authors.indexOf('Haoyu Zhang');
+  return me === 0 ? names.slice(0,4).join(', ')+', et al.' :
+    names.slice(0,3).join(', ')+', …, '+names[me]+', et al.';
+}
+for (const p of papers) {
+  const card = document.createElement('article');
+  card.className = 'paper';
+  card.id = p.id;
+  card.dataset.type = p.conference?'conference':p.arxiv?'preprint':'journal';
+  const url = p.url || (p.arxiv?'https://arxiv.org/abs/'+p.arxiv:'https://doi.org/'+p.doi);
+  const venue = (p.conference||p.venue||'arXiv')+' '+p.year;
+  card.innerHTML = '<div class="venue">'+venue+'</div><div>'+
+    '<h3><a href="'+url+'">'+p.title+'</a></h3>'+
+    '<div class="byline">'+authors(p,p.authors?.length <= 10)+'</div>'+
+    '<div class="actions"><a href="'+url+'">'+(p.conference?'OpenReview':bilingual('Paper','论文'))+'</a>'+
+    (p.project?'<a href="'+p.project+'">'+bilingual('Project','项目')+'</a>':'')+'</div></div>';
+  $('#papers').append(card);
+}
+const filters = $$('.filters button');
+for (const btn of filters) btn.onclick = () => {
+  for (const b of filters) b.setAttribute('aria-pressed', b === btn);
+  for (const card of $$('.paper')) card.hidden = btn.dataset.filter !== 'all' && card.dataset.type !== btn.dataset.filter;
+};
+
+const links = $$('nav a');
+const sections = links.map(a => $(a.hash));
+function currentSection() {
+  const atEnd = window.scrollY + innerHeight >= root.scrollHeight - 3;
+  if (atEnd) return sections[sections.length-1];
+  return sections.filter(el=>el.getBoundingClientRect().top <= $('header').offsetHeight+50).pop() || sections[0];
+}
+function highlight() {
+  const current = currentSection();
+  for (const a of links) {
+    if (a.hash === '#'+current.id) a.setAttribute('aria-current','location');
+    else a.removeAttribute('aria-current');
+  }
+}
+window.addEventListener('scroll',highlight,{passive:true});
+window.addEventListener('resize',highlight);
+highlight();
+
+</script>
+</body>
+</html>
